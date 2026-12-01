@@ -378,7 +378,7 @@ Update the link if the report is stored under a different folder or filename in 
 - **Project:** Customer Churn Prediction and Retention Action Recommendations in E-commerce
 - **Academic year:** 2025–2026
 - **Institution:** École Marocaine des Sciences de l’Ingénieur (EMSI)
-- **Authors:** Abdelkader Arras and Yassine El Maghraoui
+- **Authors:** Abdelkader Arras 
 - **Academic supervisor:** M. Kamal Najem
 
 ---
